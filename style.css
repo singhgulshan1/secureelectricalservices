@@ -532,13 +532,24 @@ address {
 
 /* Hero Core Capabilities Card */
 .hero-card {
+  position: relative;
+  overflow: hidden;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.18);
-  border-top: 4px solid var(--yellow);
   backdrop-filter: blur(12px);
   border-radius: var(--radius-lg);
-  padding: 30px;
+  padding: 34px 30px 30px;
   box-shadow: var(--shadow-lg);
+}
+
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--yellow);
 }
 
 .hero-card-header {
